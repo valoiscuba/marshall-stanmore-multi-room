@@ -1,0 +1,14 @@
+# Compilación
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.jks
+*.keystore
+
+# Datos de cada uno: registros y el sonido propio
+*.log
+__pycache__/
+.DS_Store
+android/app/src/release/res/raw/
